@@ -1,0 +1,44 @@
+<html>
+    <head>
+        <title> Calculator </title>
+        <link href="calc.css" rel="stylesheet">
+        <script src="calc.js"></script>
+    </head>
+    <body>
+        <nav>
+                Sanjana Sakthi G (26002950)
+        </nav>
+        <div class="calc">
+            <input type="text" id="display" disabled>
+            <br><br>
+            <div class="paernt">
+                <div class="f_row">
+                    <button onclick="calc(1)">1</button>
+                    <button onclick="calc(2)">2</button>
+                    <button onclick="calc(3)">3</button>
+                    <button onclick="calc('+')">+</button>
+                    <br><br>
+                </div>
+                <div class="s-row">
+                    <button onclick="calc(4)">4</button>
+                    <button onclick="calc(5)">5</button>
+                    <button onclick="calc(6)">6</button>
+                    <button onclick="calc('-')">-</button>
+                    <br><br>
+                </div>
+                <div class="t-row">
+                    <button onclick="calc(7)">7</button>
+                    <button onclick="calc(8)">8</button>
+                    <button onclick="calc(9)">9</button>
+                    <button onclick="calc('*')">*</button>
+                    <br><br>
+                </div>
+                <div class="f-row">
+                    <button onclick="ClearDisplay()">AC</button>
+                    <button onclick="calc(0)">0</button>
+                    <button onclick="result('=')">=</button>
+                    <button onclick="calc('/')">/</button>
+                </div>
+        </div>
+    </body>
+</html>

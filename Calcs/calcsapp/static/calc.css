@@ -1,0 +1,52 @@
+body
+{
+    background-color: gray;
+}
+nav
+{
+    position:fixed;
+    background-color: white;
+    top:0%;
+    left:0;
+    right:0;
+    color: black;
+    width: 100%;
+    text-align: center;
+    
+}
+.calc
+{
+    border-style: solid;
+    width: 17%;
+    padding: 10px;
+    text-align: center;
+    background-color: black;
+}
+.parent
+{
+    display: flex;
+}
+.f_row
+{
+    display: flex;
+    justify-content: space-evenly;
+    margin: 5px;
+}
+.s-row
+{
+    display: flex;
+    justify-content: space-evenly;
+    margin: 5px;
+}
+.t-row
+{
+    display: flex;
+    justify-content: space-evenly;
+    margin: 5px;
+}
+.f-row
+{
+    display: flex;
+    justify-content: space-evenly;
+    margin: 5px;
+}
